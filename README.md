@@ -9,8 +9,7 @@ This repository is part of the **Reflexive Reality** research program by [Nova S
 
 | Link | Description |
 |------|-------------|
-| [Research page](https://www.novaspivack.com/research/) | Full index of all papers, programs, and Lean archives |
-| [Full abstracts](https://novaspivack.github.io/research/abstracts/#b5f-adequacy-architecture) | Complete abstract for this library's papers |
+| [Research abstracts (notice)](https://novaspivack.github.io/research/abstracts/) | Temporary notice while the public abstracts index is revised during an ongoing audit; per-record Zenodo DOIs remain the authoritative citations |
 | [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270) | Citable DOI hub for the NEMS program |
 
 All results are machine-checked in Lean 4 with a zero-sorry policy on proof targets.
@@ -44,7 +43,7 @@ lake build
 - **[ARTIFACT.md](ARTIFACT.md)** — what the library proves, proof policy, reproduction steps
 - **[THEOREM_INVENTORY.md](THEOREM_INVENTORY.md)** — sequenced spine of named definitions and theorems
 
-The companion papers are published on Zenodo — see [novaspivack.com/research](https://www.novaspivack.com/research).
+The companion papers are published on Zenodo — see [Zenodo program hub](https://doi.org/10.5281/zenodo.19429270).
 <!-- NOVA_ZPO_ZENODO_SOFTWARE_BEGIN -->
 **Archival software (Zenodo):** https://doi.org/10.5281/zenodo.19430708
 <!-- NOVA_ZPO_ZENODO_SOFTWARE_END -->
